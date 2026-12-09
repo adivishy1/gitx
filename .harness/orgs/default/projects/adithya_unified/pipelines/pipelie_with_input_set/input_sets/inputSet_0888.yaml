@@ -1,0 +1,5 @@
+version: 1
+name: inputSet_0888
+identifier: inputSet_0888
+inputs:
+  is: echo 123
