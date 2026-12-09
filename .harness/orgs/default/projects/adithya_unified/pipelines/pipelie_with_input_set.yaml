@@ -1,0 +1,12 @@
+pipeline:
+  stages:
+    - name: stage_d635
+      id: stage_d635
+      steps:
+        - name: test
+          run:
+            script: ${{inputs.is}}
+          id: test
+  inputs:
+    is:
+      type: string
