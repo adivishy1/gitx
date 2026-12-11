@@ -17,10 +17,12 @@ pipeline:
                   type: HarnessApproval
                   timeout: 1d
                   spec:
-                    approvalMessage: Repro hold - approve to let this execution finish
+                    approvalMessage: Repro hold - approve to let this
                     includePipelineExecutionHistory: true
                     approvers:
                       userGroups:
                         - account._account_all_users
                       minimumCount: 1
                       disallowPipelineExecutor: false
+                    isAutoRejectEnabled: false
+                    approverInputs: []
