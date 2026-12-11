@@ -17,7 +17,7 @@ pipeline:
                   type: HarnessApproval
                   timeout: 1d
                   spec:
-                    approvalMessage: Repro hold - approve to let this sd
+                    approvalMessage: Repro hold - approve to let this sd sd
                     includePipelineExecutionHistory: true
                     approvers:
                       userGroups:
