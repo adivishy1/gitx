@@ -1,0 +1,28 @@
+pipeline:
+  identifier: pr_checks_repro
+  name: pr_checks_repro
+  projectIdentifier: AmitTest
+  orgIdentifier: default
+  stages:
+    - stage:
+        identifier: approval
+        name: approval
+        type: Approval
+        spec:
+          execution:
+            steps:
+              - step:
+                  identifier: wait_for_approval
+                  name: wait_for_approval
+                  type: HarnessApproval
+                  timeout: 1d
+                  spec:
+                    approvalMessage: Repro hold - approve to let this
+                    includePipelineExecutionHistory: true
+                    approvers:
+                      userGroups:
+                        - account._account_all_users
+                      minimumCount: 1
+                      disallowPipelineExecutor: false
+                    isAutoRejectEnabled: false
+                    approverInputs: []
