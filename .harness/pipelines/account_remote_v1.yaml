@@ -6,3 +6,5 @@ pipeline:
         - id: s1
           run:
             script: echo hello
+    - template:
+        uses: account.acc2@v1
