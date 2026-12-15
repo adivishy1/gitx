@@ -5,6 +5,6 @@ pipeline:
       steps:
         - id: s1
           run:
-            script: echo hello
+            script: echo hello-1
     - template:
         uses: account.acc2@v1
