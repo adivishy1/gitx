@@ -1,0 +1,17 @@
+template:
+  name: pipeline templ
+  identifier: pipeline_templ
+  versionLabel: v1
+  type: Pipeline
+  projectIdentifier: AmitTest
+  orgIdentifier: default
+  tags: {}
+  spec:
+    stages:
+      - stage:
+          name: fd
+          identifier: fd
+          tags: {}
+          template:
+            templateRef: stage_templ
+            versionLabel: v1
