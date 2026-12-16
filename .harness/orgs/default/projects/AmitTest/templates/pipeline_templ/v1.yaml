@@ -8,23 +8,47 @@ template:
   tags: {}
   spec:
     stages:
-      - stage:
-          name: ds
-          identifier: ds
-          tags: {}
-          template:
-            templateRef: stage_templ1
-            versionLabel: v1
-            templateInputs:
+      - parallel:
+          - stage:
+              name: ds
+              identifier: ds
+              tags: {}
+              template:
+                templateRef: stage_templ1
+                versionLabel: v1
+                templateInputs:
+                  type: Custom
+                  spec:
+                    execution:
+                      steps:
+                        - step:
+                            identifier: ShellScript_1
+                            type: ShellScript
+                            spec:
+                              source:
+                                type: Inline
+                                spec:
+                                  script: <+input>
+          - stage:
+              name: ds2
+              identifier: ds2
+              description: ""
               type: Custom
               spec:
                 execution:
                   steps:
                     - step:
-                        identifier: ShellScript_1
                         type: ShellScript
+                        name: ShellScript_1
+                        identifier: ShellScript_1
                         spec:
+                          shell: Bash
+                          executionTarget: {}
                           source:
                             type: Inline
                             spec:
-                              script: <+input>
+                              script: echo p1
+                          environmentVariables: []
+                          outputVariables: []
+                        timeout: 10m
+              tags: {}
