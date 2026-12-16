@@ -9,9 +9,9 @@ template:
   spec:
     stages:
       - stage:
-          name: fd
-          identifier: fd
+          name: ds
+          identifier: ds
           tags: {}
           template:
-            templateRef: stage_templ
+            templateRef: stage_templ1
             versionLabel: v1
