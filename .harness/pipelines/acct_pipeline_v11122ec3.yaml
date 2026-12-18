@@ -1,0 +1,8 @@
+pipeline:
+  stages:
+    - id: stage
+      runtime: shell
+      steps:
+        - id: s1
+          run:
+            script: echo hello
