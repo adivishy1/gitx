@@ -28,5 +28,5 @@ template:
                           script: <+input>
                       environmentVariables: []
                       outputVariables: []
-                    timeout: 10m
+                    timeout: 100m
           tags: {}
