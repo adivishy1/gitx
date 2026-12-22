@@ -1,0 +1,7 @@
+pipeline:
+  stages:
+    - name: stage_7d5e
+      id: stage_7d5e
+      steps:
+        - run:
+            script: echo hello
